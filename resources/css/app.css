@@ -1,9 +1,61 @@
-@import "tailwindcss" theme(static);
+@layer theme, base, components, utilities;
+@import url(_colors.css) layer(theme);
+@import url(_fonts.css) layer(theme);
+@import "tailwindcss";
+
 @source "../views/";
 @source "../../app/";
 
-@layer base {
-  .e-content a {
-    @apply text-blue-600 hover:underline;
-  }
+@theme static {
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1280px;
+    --breakpoint-2xl: initial;
+
+    --color-*: initial;
+    --color-current: currentColor;
+    --color-transparent: transparent;
+    --color-brand-gray: var(--color-gray-90);
+    --color-white: #ffffff;
+    --color-black: var(--color-gray-10);
+    --color-primary: var(--color-orange-40);
+    --color-primary-container: var(--color-orange-90) ;
+    --color-on-primary-container: var(--color-orange-10) ;
+    --color-secondary: var(--color-green-40);
+    --color-secondary-container: var(--color-green-90) ;
+    --color-on-secondary-container: var(--color-green-20);
+    --color-neutral: var(--color-gray-40);
+    --color-neutral-container: var(--color-gray-90);
+    --color-on-neutral-container: var(--color-gray-20);
+    --color-surface: var(--color-gray-98);
+    --color-surface-bright: var(--color-gray-99);
+    --color-surface-dim: var(--color-gray-80);
+    --color-container-inverse: var(--color-gray-20);
+    --color-container-highest: var(--color-gray-90);
+    --color-container-higher: var(--color-gray-92);
+    --color-container: var(--color-gray-94);
+    --color-container-lower: var(--color-gray-96);
+    --color-container-lowest: var(--color-white);
+    --color-on-inverse: var(--color-gray-98);
+    --color-outline: var(--color-gray-50);
+    --color-outline-light: var(--color-gray-80);
+
+    --color-link: var(--color-orange-40);
+    --color-link-visited: var(--color-orange-20);
+    --color-link-inverse: var(--color-orange-50);
+
+    --color-logo-orange: #ba442f;
+    --color-logo-gray: #6c6964;
+    --color-logo-black: #313130;
+    --color-logo-white: #ffffff;
+
+    --shadow-z1: 0.25px 1px 2px rgba(23, 24, 26, 0.2), 0.5px 2px 4px 1px rgba(23, 24, 26, 0.1);
+    --shadow-z2: 0.5px 2px 4px rgba(23, 24, 26, 0.2), 1px 4px 8px 1px rgba(23, 24, 26, 0.1);
+    --shadow-z3: 0.75px 3px 6px rgba(23, 24, 26, 0.2), 1.5px 6px 12px 1px rgba(23, 24, 26, 0.1);
+    --shadow-z4: 1.25px 5px 10px rgba(23, 24, 26, 0.2), 2.5px 10px 10px 1px rgba(23, 24, 26, 0.1);
+    --shadow-z5: 2px 8px 16px rgba(23, 24, 26, 0.2), 4px 16px 32px 1px rgba(23, 24, 26, 0.1);
+
+    --font-sans: "Figtree", sans-serif;
+    --font-accent: "Goldman", "Figtree", sans-serif;
 }
