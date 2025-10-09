@@ -15,7 +15,7 @@
     --breakpoint-xl: 1280px;
     --breakpoint-2xl: initial;
 
-    --color-*: initial;
+    /*--color-*: initial;*/
     --color-current: currentColor;
     --color-transparent: transparent;
     --color-brand-gray: var(--color-gray-90);
