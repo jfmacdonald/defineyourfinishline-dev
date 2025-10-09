@@ -1,0 +1,54 @@
+
+.layout {
+    display: grid;
+    grid-template-columns: [full-start] 1fr [wide-start content-start flow-start] minmax(0, 60ch) [flow-end content-end wide-end] 1fr [full-end];
+    grid-template-rows: auto;
+    width: 100%;
+    grid-column-gap: 1rem;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+
+    & > * {
+        grid-column: flow;
+        margin-block: 0 1.5rem;
+    }
+
+    & > :where(h2,h3,h4) {
+        margin-block: 1rem 0.5rem;
+    }
+
+    & > .content {
+        grid-column: content;
+    }
+
+    & > .wide {
+        grid-column: wide;
+    }
+
+    & > .full {
+        grid-column: full;
+    }
+}
+
+
+@media (min-width: 840px) {
+    .layout {
+        grid-template-columns: [full-start] 1fr [wide-start] 1fr [content-start flow-start] minmax(0, 66ch) [flow-end content-end]
+        1fr [wide-end] 1fr [full-end];
+        grid-column-gap: 1.5rem;
+
+        & > :where(h2) {
+            grid-column: left;
+            font-size: 2rem;
+            line-height: 1.125;
+            margin-block: 1rem 0;
+            grid-row-end: span 2;
+        }
+    }
+}
+
+@media (min-width: 1200px) {
+    .layout {
+        grid-column-gap: 2rem;
+    }
+}

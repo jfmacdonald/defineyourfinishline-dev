@@ -1,6 +1,8 @@
 @layer theme, base, components, utilities;
 @import url(_colors.css) layer(theme);
 @import url(_fonts.css) layer(theme);
+@import url(_layout.css) layer(components);
+@import url(_typeset.css) layer(components);
 @import "tailwindcss";
 
 @source "../views/";
