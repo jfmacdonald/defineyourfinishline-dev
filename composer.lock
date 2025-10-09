@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "eb8782955c951232666daa6b0be1be4e",
+    "content-hash": "5c0a8069706ba8b7132e2d26321facfd",
     "packages": [
         {
             "name": "blade-ui-kit/blade-heroicons",
@@ -7868,6 +7868,24 @@
             "time": "2022-06-03T18:03:27+00:00"
         },
         {
+            "name": "wpackagist-plugin/generateblocks",
+            "version": "2.1.1",
+            "source": {
+                "type": "svn",
+                "url": "https://plugins.svn.wordpress.org/generateblocks/",
+                "reference": "tags/2.1.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/plugin/generateblocks.2.1.1.zip"
+            },
+            "require": {
+                "composer/installers": "^1.0 || ^2.0"
+            },
+            "type": "wordpress-plugin",
+            "homepage": "https://wordpress.org/plugins/generateblocks/"
+        },
+        {
             "name": "wpackagist-plugin/google-site-kit",
             "version": "1.163.0",
             "source": {
@@ -7992,6 +8010,24 @@
             },
             "type": "wordpress-plugin",
             "homepage": "https://wordpress.org/plugins/wp-optimize/"
+        },
+        {
+            "name": "wpackagist-theme/generatepress",
+            "version": "3.6.0",
+            "source": {
+                "type": "svn",
+                "url": "https://themes.svn.wordpress.org/generatepress/",
+                "reference": "3.6.0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/theme/generatepress.3.6.0.zip"
+            },
+            "require": {
+                "composer/installers": "^1.0 || ^2.0"
+            },
+            "type": "wordpress-theme",
+            "homepage": "https://wordpress.org/themes/generatepress/"
         },
         {
             "name": "yoast/wordpress-seo",

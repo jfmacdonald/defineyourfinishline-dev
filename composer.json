@@ -59,6 +59,7 @@
         "roots/wp-config": "1.0.0",
         "roots/wp-stage-switcher": "^2.2",
         "vlucas/phpdotenv": "^5.6",
+        "wpackagist-plugin/generateblocks": "^2.1",
         "wpackagist-plugin/google-site-kit": "^1.163",
         "wpackagist-plugin/imsanity": "^2.8",
         "wpackagist-plugin/mailgun": "^2.1",
@@ -66,6 +67,7 @@
         "wpackagist-plugin/wordpress-seo": "^26.0",
         "wpackagist-plugin/wp-migrate-db": "^2.7",
         "wpackagist-plugin/wp-optimize": "^4.3",
+        "wpackagist-theme/generatepress": "^3.6",
         "yoast/wordpress-seo-premium": "^26.1"
     },
     "require-dev": {
