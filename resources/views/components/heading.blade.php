@@ -40,14 +40,13 @@
     };
 
     $classes = [
+        'font-accent',
         'font-semibold',
         $sizeClasses,
         $colorClasses
     ];
 @endphp
 
-<{{ $tag }}
-    {{ $attributes->class(Arr::toCssClasses($classes)) }}
->
-    {{ $slot }}
+<{{ $tag }} {{ $attributes->class(Arr::toCssClasses($classes)) }}>
+{{ $slot }}
 </{{ $tag }}>

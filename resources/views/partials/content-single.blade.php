@@ -11,13 +11,11 @@
         @php(the_content())
     </div>
 
-    @if ($pagination())
-        <footer>
-            <nav class="page-nav" aria-label="Page">
-                {!! $pagination !!}
-            </nav>
-        </footer>
-    @endif
+    <footer>
+        <nav class="page-nav flex justify-between" aria-label="Page">
+            {!! get_previous_post_link('%link', '&laquo; Previous Post') !!} {!! get_next_post_link('%link', 'Next Post &raquo;') !!}
+        </nav>
+    </footer>
 
     @php(comments_template())
 </article>
