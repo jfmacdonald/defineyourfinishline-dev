@@ -55,3 +55,6 @@ yarn-error.log
 # Tests
 .phpunit.cache
 test-results
+
+# Scratch
+scratch/
