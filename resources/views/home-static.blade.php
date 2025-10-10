@@ -4,16 +4,16 @@ $menu     = [ 'The Plan', 'Weekly Updates', 'Health & Wealth', 'About' ];
 $weekly   = Vite::asset( 'resources/images/weekly-profit-20251003.png' );
 $articles = [
 	[
-		'title'   => 'Physical Wealth',
-		'date'    => 'October 5, 2025',
-		'image'   => Vite::asset( 'resources/images/archerplates-4x5.jpg' ),
-		'excerpt' => 'Building strength is making deposits into an account you hope to never withdraw from.'
-	],
-	[
 		'title'   => '10/5 Weekend Update: Payday',
 		'date'    => 'October 5, 2025',
 		'image'   => Vite::asset( 'resources/images/volatility-4x5.jpg' ),
 		'excerpt' => 'A key facet of this plan is taking withdrawals above my weekly goal.'
+	],
+	[
+		'title'   => 'What It Was Like, What Happened, and What It Is Now',
+		'date'    => 'October 1, 2025',
+		'image'   => Vite::asset( 'resources/images/beforeandafter.jpg' ),
+		'excerpt' => 'To not think about money – that is wealth.'
 	],
 	[
 		'title'   => 'One Sheet to Rule Them All',
@@ -160,11 +160,99 @@ $articles = [
                 <div class="mx-auto max-w-2xl text-center">
                     <h2 class="text-4xl font-semibold tracking-tight text-balance text-gray-900 sm:text-5xl dark:text-white">
                         Executing the Plan</h2>
-                    <p class="mt-2 text-lg/8 text-gray-600 dark:text-gray-300">My journey to grow $60K to $200K in 500
-                        days — 1% a week./p>
+                    <p class="mt-2 text-lg/8 text-gray-600 dark:text-gray-300">
+                        My journey to grow $60K to $200K in 500 days by targeting 1% profit each week.
+                    </p>
+                </div>
+                {{-- Side by side --}}
+                <div class="grid md:grid-cols-5 gap-6 mt-12 lg:mt-16">
+                    <div class="md:col-span-3">
+                        <div class="bg-white px-6 lg:px-8 dark:bg-gray-900">
+                            <div class="mx-auto max-w-3xl text-base/7 text-gray-700 dark:text-gray-300">
+                                <time
+                                        datetime="2020-03-16"
+                                        class="text-gray-600 dark:text-gray-400">October 8, 2025
+                                </time>
+                                <h3 class="mt-1 text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl dark:text-white">
+                                    Physical Wealth</h3>
+
+
+                                <figure class="mt-4">
+                                    <img
+                                            src="{{ Vite::asset('resources/images/archerplates-4x5.jpg') }}"
+                                            alt=""
+                                            class="aspect-square rounded-lg bg-gray-50 object-cover dark:bg-gray-800" />
+                                    <figcaption class="mt-4 flex gap-x-2 text-sm/6 text-gray-500 dark:text-gray-400">
+                                        <svg
+                                                viewBox="0 0 20 20"
+                                                fill="currentColor"
+                                                data-slot="icon"
+                                                aria-hidden="true"
+                                                class="mt-0.5 size-5 flex-none text-gray-300 dark:text-gray-600">
+                                            <path
+                                                    d="M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0Zm-7-4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM9 9a.75.75 0 0 0 0 1.5h.253a.25.25 0 0 1 .244.304l-.459 2.066A1.75 1.75 0 0 0 10.747 15H11a.75.75 0 0 0 0-1.5h-.253a.25.25 0 0 1-.244-.304l.459-2.066A1.75 1.75 0 0 0 9.253 9H9Z"
+                                                    clip-rule="evenodd"
+                                                    fill-rule="evenodd" />
+                                        </svg>
+                                        Faucibus commodo massa rhoncus, volutpat.
+                                    </figcaption>
+                                </figure>
+                                <p class="mt-6 text-xl/8">Aliquet nec orci mattis amet quisque ullamcorper neque, nibh
+                                    sem. At arcu, sit dui mi, nibh dui, diam eget aliquam. Quisque id at vitae feugiat
+                                    egestas ac. Diam nulla orci at in viverra scelerisque eget. Eleifend egestas
+                                    fringilla sapien.</p>
+                                
+                                <a
+                                        href="#"
+                                        class="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600 hover:bg-gray-100 dark:bg-gray-800/60 dark:text-gray-300 dark:hover:bg-gray-800">
+                                    Read more . . .
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="space-y-12 md:col-span-2 py-20">
+                        @foreach($articles as $article)
+                            <article class="relative isolate flex flex-col gap-8 md:flex-row">
+                                <div class="relative aspect-video sm:aspect-2/1 md:aspect-square md:w-64 lg:shrink-0">
+                                    <img
+                                            src="{{$article['image']}}"
+                                            alt=""
+                                            class="absolute inset-0 size-full rounded-lg  bg-gray-50 object-cover dark:bg-gray-800" />
+                                    <div class="absolute inset-0 rounded-lg  inset-ring inset-ring-gray-900/10 dark:inset-ring-white/10"></div>
+                                </div>
+                                <div>
+                                    <div class="group relative max-w-xl">
+                                        <h4 class="mt-3 text-normal/6 font-semibold text-gray-900 group-hover:text-gray-600 dark:text-white dark:group-hover:text-gray-300">
+                                            <a href="#"> <span class="absolute inset-0"></span> {{ $article['title'] }}
+                                            </a>
+                                        </h4>
+                                        <div class=" text-xs">
+                                            <time
+                                                    datetime="2020-03-16"
+                                                    class="text-gray-600 dark:text-gray-400">{{ $article['date'] }}</time>
+                                        </div>
+                                        <p class="mt-3 text-sm/6 text-gray-600 dark:text-gray-400">
+                                            {{ $article['excerpt'] }}
+                                        </p>
+                                        <div class="flex items-center gap-x-4 text-xs">
+                                            <a
+                                                    href="#"
+                                                    class="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600 hover:bg-gray-100 dark:bg-gray-800/60 dark:text-gray-300 dark:hover:bg-gray-800">Tag1</a>
+                                            <a
+                                                    href="#"
+                                                    class="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600 hover:bg-gray-100 dark:bg-gray-800/60 dark:text-gray-300 dark:hover:bg-gray-800">Tag2</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                        @endforeach
+                    </div>
                 </div>
                 {{-- Text on image --}}
-                <div class="mx-auto mt-16 grid max-w-2xl auto-rows-fr grid-cols-1 gap-8 sm:mt-20 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+                <h2 class="mt-20">Alternate Blog Layouts</h2>
+                <div class="mx-auto  grid max-w-2xl auto-rows-fr grid-cols-1 gap-8  lg:mx-0 lg:max-w-none lg:grid-cols-3">
                     @foreach($articles as $article)
                         <article class="relative isolate flex flex-col justify-end overflow-hidden rounded-lg  bg-gray-900 px-8 pt-80 pb-8 sm:pt-48 lg:pt-80 dark:bg-gray-800">
                             <img
@@ -221,11 +309,10 @@ $articles = [
                             </div>
                         </article>
                     @endforeach
-
                 </div>
+
             </div>
         </div>
-
     </div>
 
 @endsection
