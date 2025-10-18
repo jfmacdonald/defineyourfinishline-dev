@@ -15,6 +15,6 @@ Route::get('/welcome/', function () {
 	return view('welcome');
 });
 
-Route::get('/home-static/', function () {
-    return view('home-static');
+Route::get('/mockup/home1', function () {
+    return view('mockup.home1');
 });
