@@ -1,24 +1,24 @@
 <?php
 $company  = 'One Percent Profit Plan';
 $menu     = [ 'The Plan', 'Weekly Updates', 'Health & Wealth', 'About' ];
-$weekly   = Vite::asset( 'resources/images/weekly-profit-20251003.png' );
+$weekly   = Vite::asset( 'resources/images/mockup/weekly-profit-20251003.png' );
 $articles = [
 	[
 		'title'   => '10/5 Weekend Update: Payday',
 		'date'    => 'October 5, 2025',
-		'image'   => Vite::asset( 'resources/images/volatility-4x5.jpg' ),
+		'image'   => Vite::asset( 'resources/images/mockup/volatility-4x5.jpg' ),
 		'excerpt' => 'A key facet of this plan is taking withdrawals above my weekly goal.'
 	],
 	[
 		'title'   => 'What It Was Like, What Happened, and What It Is Now',
 		'date'    => 'October 1, 2025',
-		'image'   => Vite::asset( 'resources/images/beforeandafter.jpg' ),
+		'image'   => Vite::asset( 'resources/images/mockup/beforeandafter.jpg' ),
 		'excerpt' => 'To not think about money – that is wealth.'
 	],
 	[
 		'title'   => 'One Sheet to Rule Them All',
 		'date'    => 'September 10, 2025',
-		'image'   => Vite::asset( 'resources/images/gollum-4x5.jpg' ),
+		'image'   => Vite::asset( 'resources/images/mockup/gollum-4x5.jpg' ),
 		'excerpt' => 'I spent time working on the “One Spreadsheet”, aka “The Spreadsheet to rule them all”.'
 	]
 ]
@@ -146,7 +146,7 @@ $articles = [
                         </div>
                     </div>
                     <img
-                            src="{{ Vite::asset('resources/images/weekly-profit-20251003.png') }}"
+                            src="{{ Vite::asset('resources/images/mockup/weekly-profit-20251003.png') }}"
                             alt=""
                             class="mt-10 aspect-16/9 w-full max-w-lg rounded-lg  object-cover outline-1 -outline-offset-1 outline-black/5 sm:mt-16 lg:mt-0 lg:max-w-none xl:row-span-2 xl:row-end-2 dark:outline-white/10" />
                 </div>
@@ -179,7 +179,7 @@ $articles = [
 
                                 <figure class="mt-4">
                                     <img
-                                            src="{{ Vite::asset('resources/images/archerplates-4x5.jpg') }}"
+                                            src="{{ Vite::asset('resources/images/mockup/archerplates-4x5.jpg') }}"
                                             alt=""
                                             class="aspect-square rounded-lg bg-gray-50 object-cover dark:bg-gray-800" />
                                     <figcaption class="mt-4 flex gap-x-2 text-sm/6 text-gray-500 dark:text-gray-400">
