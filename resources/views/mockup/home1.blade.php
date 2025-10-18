@@ -199,14 +199,12 @@ $articles = [
                                 </figure>
                                 <p class="mt-6 text-xl/8">Aliquet nec orci mattis amet quisque ullamcorper neque, nibh
                                     sem. At arcu, sit dui mi, nibh dui, diam eget aliquam. Quisque id at vitae feugiat
-                                    egestas ac. Diam nulla orci at in viverra scelerisque eget. Eleifend egestas
+                                    egestas ac. Diam nulla orci at in viverra scelerisque ege t. Eleifend egestas
                                     fringilla sapien.</p>
-                                
                                 <a
                                         href="#"
                                         class="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600 hover:bg-gray-100 dark:bg-gray-800/60 dark:text-gray-300 dark:hover:bg-gray-800">
-                                    Read more . . .
-                                </a>
+                                    Read more . . . </a>
                             </div>
                         </div>
 
